@@ -29,3 +29,20 @@ if show_time == 'Evening' or is_weekend:
 else:
     print('No extra charges will be applied')
 print(f'Extra charges: {extra_charges:.2f}')
+
+if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
+    print('Ticket booking condition satisfied')
+
+    service_charges = 0
+    if seat_type == 'Premium':
+        service_charges = 5
+    elif seat_type == 'Gold':
+        service_charges = 3
+    else:
+        service_charges = 1
+    print(f'Service charges: {service_charges:.2f}')
+
+    final_price = base_price - discount + extra_charges + service_charges
+    print(f'Final price of ticket: {final_price:.2f}')
+else:
+    print('Ticket booking failed due to restrictions')
