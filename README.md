@@ -18,3 +18,4 @@ This repository contains my solutions to the **Python Certification** labs, work
 | 03 | Employee Profile Validator  | ✅  | [View](./01.%20Python%20Basics/03.%20Employee%20Profile%20Validator.py)|
 | 04 | Bill Splitter  | ✅  | [View](./01.%20Python%20Basics/04.%20Bill%20Splitter.py)|
 | 05 | Movie Ticket Booking Calculator  | ✅  | [View](./01.%20Python%20Basics/05.%20Movie%20Ticket%20Booking%20Calculator.py)|
+| 06 | Travel Weather Planner  | ✅  | [View](./01.%20Python%20Basics/06.%20Travel%20Weather%20Planner.py)|
