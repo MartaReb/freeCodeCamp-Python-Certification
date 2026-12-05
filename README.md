@@ -20,3 +20,4 @@ This repository contains my solutions to the **Python Certification** labs, work
 | 05 | Movie Ticket Booking Calculator  | ✅  | [View](./01.%20Python%20Basics/05.%20Movie%20Ticket%20Booking%20Calculator.py)|
 | 06 | Travel Weather Planner  | ✅  | [View](./01.%20Python%20Basics/06.%20Travel%20Weather%20Planner.py)|
 | 07 | Kitchen Inventory Tracker  | ✅  | [View](./01.%20Python%20Basics/07.%20Kitchen%20Inventory%20Tracker.py)|
+| 08 | Discount Calculator | ✅  | [View](./01.%20Python%20Basics/08.%20Discount%20Calculator.py)|
