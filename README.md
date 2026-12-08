@@ -22,3 +22,4 @@ This repository contains my solutions to the **Python Certification** labs, work
 | 07 | Kitchen Inventory Tracker  | ✅  | [View](./01.%20Python%20Basics/07.%20Kitchen%20Inventory%20Tracker.py)|
 | 08 | Discount Calculator | ✅  | [View](./01.%20Python%20Basics/08.%20Discount%20Calculator.py)|
 | 09 | Caesar Cipher | ✅  | [View](./01.%20Python%20Basics/09.%20Caesar%20Cipher.py)|
+| 10 | RPG Character | ✅  | [View](./01.%20Python%20Basics/10.%20RPG%20Character.py)|
