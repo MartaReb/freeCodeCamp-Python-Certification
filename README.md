@@ -23,3 +23,9 @@ This repository contains my solutions to the **Python Certification** labs, work
 | 08 | Discount Calculator | ✅  | [View](./01.%20Python%20Basics/08.%20Discount%20Calculator.py)|
 | 09 | Caesar Cipher | ✅  | [View](./01.%20Python%20Basics/09.%20Caesar%20Cipher.py)|
 | 10 | RPG Character | ✅  | [View](./01.%20Python%20Basics/10.%20RPG%20Character.py)|
+
+## Loops and Sequences
+
+| Number          | Project          | Status      | Solution              |
+| ----------------| -----------------| ------------| ----------------------|
+| 01 | Concert Program Planner    |  ✅  | [View](./02.%20Loops%20and%20Sequences/01.%20Concert%20Program%20Planner.py) |
