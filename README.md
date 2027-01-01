@@ -29,3 +29,4 @@ This repository contains my solutions to the **Python Certification** labs, work
 | Number          | Project          | Status      | Solution              |
 | ----------------| -----------------| ------------| ----------------------|
 | 01 | Concert Program Planner    |  ✅  | [View](./02.%20Loops%20and%20Sequences/01.%20Concert%20Program%20Planner.py) |
+| 02 | Version Checker    |  ✅  | [View](./02.%20Loops%20and%20Sequences/02.%20Version%20Checker.py) |
